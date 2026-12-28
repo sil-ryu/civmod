@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="70f482f4-ea6c-40b4-b7aa-b5c88cbefa12" version="1">
+	<Properties>
+		<Name>Project SHOGUN</Name>
+		<Teaser>Real-time battles with persistent armies.</Teaser>
+		<Description>Armies carry persistent formations of soldiers. Engaging an enemy army starts a real-time battle in the SHOGUN battle program; casualties, experience, morale and commanders carry back to the campaign. Requires Gathering Storm and the SHOGUN bridge.</Description>
+		<Authors>Project SHOGUN</Authors>
+		<CompatibleVersions>2.0</CompatibleVersions>
+		<AffectsSavedGames>1</AffectsSavedGames>
+	</Properties>
+	<Dependencies>
+		<Mod id="4873eb62-8ccc-4574-b784-dda455e74e68" title="LOC_EXPANSION2_MOD_TITLE"/>
+	</Dependencies>
+	<InGameActions>
+		<AddGameplayScripts id="Shogun_GameplayScripts">
+			<File>Scripts/Shogun_Gameplay.lua</File>
+		</AddGameplayScripts>
+		<ReplaceUIScript id="Shogun_UnitPanel">
+			<Properties>
+				<LoadOrder>1000</LoadOrder>
+				<LuaContext>UnitPanel</LuaContext>
+				<LuaReplace>UI/UnitPanel_Shogun.lua</LuaReplace>
+			</Properties>
+		</ReplaceUIScript>
+		<ImportFiles id="Shogun_Imports">
+			<File>Scripts/Shogun_Json.lua</File>
+			<File>Scripts/Shogun_Army.lua</File>
+			<File>UI/UnitPanel_Shogun.lua</File>
+		</ImportFiles>
+	</InGameActions>
+	<Files>
+		<File>Scripts/Shogun_Gameplay.lua</File>
+		<File>Scripts/Shogun_Json.lua</File>
+		<File>Scripts/Shogun_Army.lua</File>
+		<File>UI/UnitPanel_Shogun.lua</File>
+	</Files>
+</Mod>

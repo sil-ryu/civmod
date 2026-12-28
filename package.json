@@ -1,0 +1,21 @@
+{
+  "name": "project-shogun",
+  "private": true,
+  "type": "module",
+  "description": "Project SHOGUN: Civ VI campaign + real-time battle bridge",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "bridge": "node bridge/src/cli.ts watch",
+    "probe": "node bridge/src/cli.ts probe",
+    "test": "node --test \"bridge/test/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "install-mod": "powershell -ExecutionPolicy Bypass -File tools/install-mod.ps1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "fengari": "^0.1.4",
+    "typescript": "5.9"
+  }
+}
